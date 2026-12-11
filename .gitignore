@@ -1,0 +1,6 @@
+# Third-party paper (copyrighted) and RSNA dataset labels; notebooks download the data
+Research_Paper_PRML.pdf
+Research/boneage-training-dataset.csv
+Training_weight.txt
+*.pth
+.ipynb_checkpoints/
